@@ -1,0 +1,7 @@
+numpy==1.26.4
+scikit-learn==1.5.2
+matplotlib==3.9.2
+flwr==1.13.1
+opacus==1.5.2
+tenseal==0.3.16
+pytest==8.3.3

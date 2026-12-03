@@ -1,0 +1,239 @@
+[
+  {
+    "mode": "central",
+    "seed": 42,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 1.856719687000009,
+    "parameter_bytes": 0,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      426
+    ],
+    "client_prevalence": [
+      0.3732394278049469
+    ],
+    "round": 20,
+    "auc": 0.9968553459119498,
+    "f1": 0.9504950495049505,
+    "accuracy": 0.965034965034965
+  },
+  {
+    "mode": "central",
+    "seed": 43,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.8416341329999995,
+    "parameter_bytes": 0,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      426
+    ],
+    "client_prevalence": [
+      0.3732394278049469
+    ],
+    "round": 20,
+    "auc": 0.9958071278825996,
+    "f1": 0.9811320754716981,
+    "accuracy": 0.986013986013986
+  },
+  {
+    "mode": "central",
+    "seed": 44,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.8093683049999925,
+    "parameter_bytes": 0,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      426
+    ],
+    "client_prevalence": [
+      0.3732394278049469
+    ],
+    "round": 20,
+    "auc": 0.9909853249475891,
+    "f1": 0.9607843137254902,
+    "accuracy": 0.972027972027972
+  },
+  {
+    "mode": "iid",
+    "seed": 42,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.8049649530000096,
+    "parameter_bytes": 410400,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      86,
+      85,
+      85,
+      85,
+      85
+    ],
+    "client_prevalence": [
+      0.40697672963142395,
+      0.34117648005485535,
+      0.3529411852359772,
+      0.364705890417099,
+      0.4000000059604645
+    ],
+    "round": 20,
+    "auc": 0.9981132075471698,
+    "f1": 0.9807692307692307,
+    "accuracy": 0.986013986013986
+  },
+  {
+    "mode": "iid",
+    "seed": 43,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.8158394780000009,
+    "parameter_bytes": 410400,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      86,
+      85,
+      85,
+      85,
+      85
+    ],
+    "client_prevalence": [
+      0.41860464215278625,
+      0.4000000059604645,
+      0.4000000059604645,
+      0.364705890417099,
+      0.2823529541492462
+    ],
+    "round": 20,
+    "auc": 0.9949685534591195,
+    "f1": 0.9719626168224299,
+    "accuracy": 0.9790209790209791
+  },
+  {
+    "mode": "iid",
+    "seed": 44,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.8757970170000107,
+    "parameter_bytes": 410400,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      86,
+      85,
+      85,
+      85,
+      85
+    ],
+    "client_prevalence": [
+      0.43023255467414856,
+      0.30588236451148987,
+      0.38823530077934265,
+      0.38823530077934265,
+      0.3529411852359772
+    ],
+    "round": 20,
+    "auc": 0.9890985324947589,
+    "f1": 0.9504950495049505,
+    "accuracy": 0.965034965034965
+  },
+  {
+    "mode": "non-iid",
+    "seed": 42,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.8453250340000125,
+    "parameter_bytes": 410400,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      99,
+      92,
+      85,
+      79,
+      71
+    ],
+    "client_prevalence": [
+      0.10101009905338287,
+      0.22826087474822998,
+      0.3764705955982208,
+      0.5443037748336792,
+      0.7464788556098938
+    ],
+    "round": 20,
+    "auc": 0.9981132075471698,
+    "f1": 0.9807692307692307,
+    "accuracy": 0.986013986013986
+  },
+  {
+    "mode": "non-iid",
+    "seed": 43,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.7873346900000087,
+    "parameter_bytes": 410400,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      99,
+      92,
+      85,
+      79,
+      71
+    ],
+    "client_prevalence": [
+      0.10101009905338287,
+      0.22826087474822998,
+      0.3764705955982208,
+      0.5443037748336792,
+      0.7464788556098938
+    ],
+    "round": 20,
+    "auc": 0.9949685534591195,
+    "f1": 0.9622641509433962,
+    "accuracy": 0.972027972027972
+  },
+  {
+    "mode": "non-iid",
+    "seed": 44,
+    "rounds": 20,
+    "local_epochs": 2,
+    "noise": null,
+    "seconds": 0.752647187000008,
+    "parameter_bytes": 410400,
+    "epsilon_by_client": [],
+    "delta": null,
+    "client_sizes": [
+      99,
+      92,
+      85,
+      79,
+      71
+    ],
+    "client_prevalence": [
+      0.10101009905338287,
+      0.22826087474822998,
+      0.3764705955982208,
+      0.5443037748336792,
+      0.7464788556098938
+    ],
+    "round": 20,
+    "auc": 0.9882599580712788,
+    "f1": 0.9504950495049505,
+    "accuracy": 0.965034965034965
+  }
+]
