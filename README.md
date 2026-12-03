@@ -6,7 +6,8 @@
 ![Opacus](https://img.shields.io/badge/Opacus-1.5.2-blue)
 ![TenSEAL](https://img.shields.io/badge/TenSEAL-0.3.16-orange)
 ![Tests](https://img.shields.io/badge/Tests-6%20passed-brightgreen)
-![Docker](https://img.shields.io/badge/Docker-Configured-2496ED)
+![Docker](https://img.shields.io/badge/Docker-Build%20Passing-brightgreen)
+![CI](https://github.com/nick-kar/federated-healthcare/actions/workflows/ci.yml/badge.svg)
 
 ## Overview
 
@@ -613,9 +614,7 @@ Run the containerized test suite:
 docker run --rm federated-healthcare
 ```
 
-The Docker configuration uses Python 3.11 and CPU-compatible PyTorch.
-
-Local verification was performed using Python 3.12 on Windows. Successful container execution remains subject to Docker and CI verification.
+Local verification was performed using Python 3.12 on Windows. The Docker image was successfully built through GitHub Actions in a Linux environment.
 
 ## Continuous Integration
 
@@ -634,9 +633,7 @@ The workflow is configured to perform:
 5. Homomorphic encryption verification.
 6. Docker image build.
 
-The workflow targets a Linux environment to support cross-platform verification.
-
-CI and Docker build status should be confirmed through GitHub Actions after repository publication.
+All GitHub Actions workflow steps passed successfully, including dependency installation, automated testing, federated learning smoke experiments, homomorphic encryption verification and Docker image building.
 
 ## Reproducibility
 
